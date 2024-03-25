@@ -53,9 +53,11 @@ You have been tasked to perform a forensic acquisition from a single volume cont
 
 ### Chain of Custody:
 
-Original Drive Created - David Thomsen - (XX - 11:52:00) - 3/25/24
-Create Image of Drive - David Thomsen - (11:53:26-11:53:28) - 3/25/24
-Clone Image Created - David Thomsen - (11:58:39-11:58:41) - 3/25/24
+- Original Drive Created - David Thomsen - (XX - 11:52:00) - 3/25/24
+
+- Create Image of Drive - David Thomsen - (11:53:26-11:53:28) - 3/25/24
+
+- Clone Image Created - David Thomsen - (11:58:39-11:58:41) - 3/25/24
 
 **ALL TIME BETWEEN CREATION AND THE LAST CLONE CREATION IT WAS IN MY POSSESSION**
 
